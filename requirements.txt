@@ -1,0 +1,4 @@
+flask>=3.1,<4
+pymongo>=4.10,<5
+python-dotenv>=1.0
+gevent>=25.0

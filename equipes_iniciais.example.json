@@ -1,0 +1,4 @@
+[
+  { "nome": "Equipe Alfa", "lider_nome": "Fulano de Tal", "lider_email": "fulano@exemplo.com" },
+  { "nome": "Equipe Beta", "lider_nome": "Ciclana Souza", "lider_email": "ciclana@exemplo.com" }
+]
